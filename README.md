@@ -38,10 +38,10 @@ I'm a Software Engineering student at Zhengzhou University, from Bangladesh. I b
 **🔭 Currently**
 
 <!-- SYNC:CURRENT:START -->
-- **Working on** — <a href="https://github.com/MeazbahMehedi/CampusFind">CampusFind</a>: Explore the latest code and documentation. <sub>· Last commit: today</sub>
-- **Working on** — scholarsend: Give students their time back: personal professor outreach with Gmail, QQ Mail, attachments and thoughtful scheduling. <sub>· Last commit: today</sub>
-- **Working on** — KeyFlow: Keyboard-based text entry for Microsoft Word <sub>· Last commit: today</sub>
-- **Working on** — <a href="https://github.com/MeazbahMehedi/emessa-business-manager">emessa-business-manager</a>: Inventory and warehouse management for EMESSA. Work in progress. <sub>· Last commit: today</sub>
+- **Working on** — <a href="https://github.com/MeazbahMehedi/CampusFind">CampusFind</a>: Explore the latest code and documentation. <sub>· Last commit: 1 day ago</sub>
+- **Working on** — scholarsend: Give students their time back: personal professor outreach with Gmail, QQ Mail, attachments and thoughtful scheduling. <sub>· Last commit: 1 day ago</sub>
+- **Working on** — KeyFlow: Keyboard-based text entry for Microsoft Word <sub>· Last commit: 1 day ago</sub>
+- **Working on** — <a href="https://github.com/MeazbahMehedi/emessa-business-manager">emessa-business-manager</a>: Inventory and warehouse management for EMESSA. Work in progress. <sub>· Last commit: 1 day ago</sub>
 <!-- SYNC:CURRENT:END -->
 
 <br clear="both" />
@@ -100,7 +100,7 @@ I'm a Software Engineering student at Zhengzhou University, from Bangladesh. I b
 <!-- SYNC:HEALTH:START -->
 [![Profile refresh](https://github.com/MeazbahMehedi/MeazbahMehedi/actions/workflows/profile.yml/badge.svg)](https://github.com/MeazbahMehedi/MeazbahMehedi/actions/workflows/profile.yml)
 
-<sub>Last synced: 2026-11-29 00:29 China Standard Time (UTC+08:00)</sub>
+<sub>Last synced: 2026-11-29 06:33 China Standard Time (UTC+08:00)</sub>
 <!-- SYNC:HEALTH:END -->
 
 ## 📊 Profile stats
