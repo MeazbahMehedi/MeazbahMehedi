@@ -38,10 +38,10 @@ I'm a Software Engineering student at Zhengzhou University, from Bangladesh. I b
 **🔭 Currently**
 
 <!-- SYNC:CURRENT:START -->
-- **Working on** — <a href="https://github.com/MeazbahMehedi/CampusFind">CampusFind</a>: Explore the latest code and documentation. <sub>· Last commit: 2 days ago</sub>
-- **Working on** — scholarsend: Give students their time back: personal professor outreach with Gmail, QQ Mail, attachments and thoughtful scheduling. <sub>· Last commit: 2 days ago</sub>
-- **Working on** — KeyFlow: Keyboard-based text entry for Microsoft Word <sub>· Last commit: 2 days ago</sub>
-- **Working on** — <a href="https://github.com/MeazbahMehedi/emessa-business-manager">emessa-business-manager</a>: Inventory and warehouse management for EMESSA. Work in progress. <sub>· Last commit: 2 days ago</sub>
+- **Working on** — <a href="https://github.com/MeazbahMehedi/CampusFind">CampusFind</a>: Explore the latest code and documentation. <sub>· Last commit: 3 days ago</sub>
+- **Working on** — scholarsend: Give students their time back: personal professor outreach with Gmail, QQ Mail, attachments and thoughtful scheduling. <sub>· Last commit: 3 days ago</sub>
+- **Working on** — KeyFlow: Keyboard-based text entry for Microsoft Word <sub>· Last commit: 3 days ago</sub>
+- **Working on** — <a href="https://github.com/MeazbahMehedi/CSTBS-PHP">CSTBS-PHP</a>: Campus stadium ticket booking, signed QR admission and gate operations built with PHP and MariaDB for XAMPP <sub>· Last commit: 3 days ago</sub>
 <!-- SYNC:CURRENT:END -->
 
 <br clear="both" />
@@ -85,8 +85,8 @@ I'm a Software Engineering student at Zhengzhou University, from Bangladesh. I b
 
 <!-- SYNC:TOOLS:START -->
 <table>
-<tr><td><strong>Languages</strong></td><td><picture><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=python,css,js,html,ts,php,java,c&amp;theme=light" /><img src="https://skillicons.dev/icons?i=python,css,js,html,ts,php,java,c&amp;theme=dark" height="40" alt="Python, CSS, JavaScript, HTML, TypeScript, PHP, Java, C" /></picture></td></tr>
-<tr><td><strong>Frameworks and data</strong></td><td><picture><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=flask,sqlite,pytorch,fastapi,react&amp;theme=light" /><img src="https://skillicons.dev/icons?i=flask,sqlite,pytorch,fastapi,react&amp;theme=dark" height="40" alt="Flask, SQLite, PyTorch, FastAPI, React" /></picture></td></tr>
+<tr><td><strong>Languages</strong></td><td><picture><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=python,css,html,php,js,java,c,bash&amp;theme=light" /><img src="https://skillicons.dev/icons?i=python,css,html,php,js,java,c,bash&amp;theme=dark" height="40" alt="Python, CSS, HTML, PHP, JavaScript, Java, C, Shell" /></picture></td></tr>
+<tr><td><strong>Frameworks and data</strong></td><td><picture><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=flask,sqlite,pytorch,fastapi&amp;theme=light" /><img src="https://skillicons.dev/icons?i=flask,sqlite,pytorch,fastapi&amp;theme=dark" height="40" alt="Flask, SQLite, PyTorch, FastAPI" /></picture></td></tr>
 <tr><td><strong>Tools</strong></td><td><picture><source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=docker,git,github,githubactions&amp;theme=light" /><img src="https://skillicons.dev/icons?i=docker,git,github,githubactions&amp;theme=dark" height="40" alt="Docker, Git, GitHub, GitHub Actions" /></picture></td></tr>
 </table>
 <!-- SYNC:TOOLS:END -->
@@ -100,7 +100,7 @@ I'm a Software Engineering student at Zhengzhou University, from Bangladesh. I b
 <!-- SYNC:HEALTH:START -->
 [![Profile refresh](https://github.com/MeazbahMehedi/MeazbahMehedi/actions/workflows/profile.yml/badge.svg)](https://github.com/MeazbahMehedi/MeazbahMehedi/actions/workflows/profile.yml)
 
-<sub>Last synced: 2026-11-30 18:36 China Standard Time (UTC+08:00)</sub>
+<sub>Last synced: 2026-12-01 07:40 China Standard Time (UTC+08:00)</sub>
 <!-- SYNC:HEALTH:END -->
 
 ## 📊 Profile stats

@@ -17,7 +17,7 @@
       "updated": "2026-10-30T13:23:22Z",
       "last_commit_at": "2026-10-26T15:29:58Z",
       "status": "Under future development",
-      "age": "34 days ago",
+      "age": "35 days ago",
       "releases": []
     },
     {
@@ -33,7 +33,7 @@
       "updated": "2026-10-30T13:53:26Z",
       "last_commit_at": "2026-11-27T16:35:12Z",
       "status": "Working on",
-      "age": "2 days ago",
+      "age": "3 days ago",
       "releases": [
         {
           "tag": "v1.2.0",
@@ -60,23 +60,7 @@
       "updated": "2026-11-27T06:21:40Z",
       "last_commit_at": "2026-11-27T16:29:33Z",
       "status": "Working on",
-      "age": "2 days ago",
-      "releases": []
-    },
-    {
-      "name": "emessa-business-manager",
-      "description": "Inventory and warehouse management for EMESSA. Work in progress.",
-      "archived": false,
-      "disabled": false,
-      "branch": "main",
-      "topics": [],
-      "stars": 0,
-      "issues": 0,
-      "pushed": "2026-11-27T16:29:42Z",
-      "updated": "2026-11-13T13:50:12Z",
-      "last_commit_at": "2026-11-27T16:29:38Z",
-      "status": "Working on",
-      "age": "2 days ago",
+      "age": "3 days ago",
       "releases": []
     },
     {
@@ -149,7 +133,7 @@
       "updated": "2026-10-30T13:22:36Z",
       "last_commit_at": "2026-10-26T16:16:49Z",
       "status": "Under future development",
-      "age": "34 days ago",
+      "age": "35 days ago",
       "releases": []
     },
     {
@@ -173,7 +157,7 @@
       "updated": "2026-11-17T14:14:39Z",
       "last_commit_at": "2026-11-27T16:29:25Z",
       "status": "Working on",
-      "age": "2 days ago",
+      "age": "3 days ago",
       "releases": [
         {
           "tag": "data-v1",
@@ -243,7 +227,7 @@
       "updated": "2026-11-14T15:39:15Z",
       "last_commit_at": "2026-11-27T16:29:28Z",
       "status": "Working on",
-      "age": "2 days ago",
+      "age": "3 days ago",
       "releases": []
     },
     {
@@ -259,7 +243,7 @@
       "updated": "2026-11-23T23:51:32Z",
       "last_commit_at": "2026-11-11T14:15:28Z",
       "status": "Under future development",
-      "age": "18 days ago",
+      "age": "19 days ago",
       "releases": []
     },
     {
@@ -285,14 +269,14 @@
       "description": "Keyboard-based text entry for Microsoft Word",
       "last_commit_at": "2026-11-27T16:30:07.000Z",
       "status": "Working on",
-      "age": "2 days ago"
+      "age": "3 days ago"
     },
     {
       "name": "scholarsend",
       "description": "Give students their time back: personal professor outreach with Gmail, QQ Mail, attachments and thoughtful scheduling.",
       "last_commit_at": "2026-11-27T16:30:10.000Z",
       "status": "Working on",
-      "age": "2 days ago"
+      "age": "3 days ago"
     }
   ],
   "contributions": [
@@ -350,7 +334,7 @@
     },
     {
       "date": "2026-11-13",
-      "count": 13
+      "count": 1
     },
     {
       "date": "2026-11-14",
@@ -410,7 +394,7 @@
     },
     {
       "date": "2026-11-28",
-      "count": 11
+      "count": 10
     },
     {
       "date": "2026-11-29",

@@ -1,24 +1,23 @@
 {
   "username": "MeazbahMehedi",
-  "updated_at": "2026-11-30T10:36:28Z",
+  "updated_at": "2026-11-30T23:40:30Z",
   "source": "GitHub repository languages API",
-  "repositories": 12,
+  "repositories": 11,
   "bytes": {
     "Batchfile": 2500,
     "C": 9486,
     "CSS": 246621,
     "Dockerfile": 1545,
-    "HTML": 231098,
+    "HTML": 230654,
     "Inno Setup": 2056,
     "Java": 57462,
-    "JavaScript": 244573,
+    "JavaScript": 113497,
     "Jupyter Notebook": 8598,
     "Mako": 494,
     "PHP": 184330,
     "PowerShell": 10453,
-    "Python": 2187823,
+    "Python": 2168055,
     "Shell": 1319,
-    "Tcl": 1197990,
-    "TypeScript": 198480
+    "Tcl": 1197990
   }
 }
