@@ -1,17 +1,17 @@
 {
   "taglines": [
-    "Building: CampusFind",
-    "Building: scholarsend",
-    "Building: KeyFlow",
-    "Building: CSTBS-PHP"
+    "Exploring: CampusFind",
+    "Exploring: scholarsend",
+    "Exploring: KeyFlow",
+    "Exploring: CSTBS-PHP"
   ],
   "projects": [
     {
-      "status": "Working on",
+      "status": "Under future development",
       "last_commit_at": "2026-11-27T16:29:25.000Z",
       "slug": "live-1",
       "name": "medevo-evaluation",
-      "category": "WORKING ON",
+      "category": "UNDER FUTURE DEVELOPMENT",
       "summary": "Independent CPU-scale evaluation of MedEvo on VQA-RAD…",
       "description": "Independent CPU-scale evaluation of MedEvo on VQA-RAD and SLAKE: frozen protocol, test baselines, reference-free repair and LoRA adaptation.",
       "stack": [
@@ -19,7 +19,7 @@
         "Python"
       ],
       "url": "https://github.com/MeazbahMehedi/medevo-evaluation",
-      "footer": "Last commit: 6 days ago · 0 stars"
+      "footer": "Last commit: 7 days ago · 0 stars"
     },
     {
       "status": "Under future development",
@@ -39,11 +39,11 @@
       "footer": "Last commit: 23 days ago · 0 stars"
     },
     {
-      "status": "Working on",
+      "status": "Under future development",
       "last_commit_at": "2026-11-27T16:35:12.000Z",
       "slug": "live-3",
       "name": "CampusFind",
-      "category": "WORKING ON",
+      "category": "UNDER FUTURE DEVELOPMENT",
       "summary": "Explore the code, documentation and latest updates.",
       "description": "Explore the code, documentation and latest updates.",
       "stack": [
@@ -53,7 +53,7 @@
         "HTML"
       ],
       "url": "https://github.com/MeazbahMehedi/CampusFind",
-      "footer": "Last commit: 6 days ago · 0 stars"
+      "footer": "Last commit: 7 days ago · 0 stars"
     },
     {
       "status": "Under future development",
@@ -69,7 +69,7 @@
         "Shell"
       ],
       "url": "https://github.com/MeazbahMehedi/ProjectPilot",
-      "footer": "Last commit: 37 days ago · 0 stars"
+      "footer": "Last commit: 38 days ago · 0 stars"
     }
   ]
 }
