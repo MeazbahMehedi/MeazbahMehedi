@@ -19,7 +19,7 @@
         "Python"
       ],
       "url": "https://github.com/MeazbahMehedi/medevo-evaluation",
-      "footer": "Last commit: 11 days ago · 0 stars"
+      "footer": "Last commit: 12 days ago · 0 stars"
     },
     {
       "status": "Under future development",
@@ -40,8 +40,24 @@
     },
     {
       "status": "Under future development",
-      "last_commit_at": "2026-11-27T16:35:12.000Z",
+      "last_commit_at": "2026-10-27T10:05:00.000Z",
       "slug": "live-3",
+      "name": "ProjectPilot",
+      "category": "UNDER FUTURE DEVELOPMENT",
+      "summary": "Java Swing desktop workspace for university…",
+      "description": "Java Swing desktop workspace for university project-topic selection, supervision and waitlists.",
+      "stack": [
+        "Java",
+        "Batchfile",
+        "Shell"
+      ],
+      "url": "https://github.com/MeazbahMehedi/ProjectPilot",
+      "footer": "Last commit: 43 days ago · 0 stars"
+    },
+    {
+      "status": "Under future development",
+      "last_commit_at": "2026-11-27T16:35:12.000Z",
+      "slug": "live-4",
       "name": "CampusFind",
       "category": "UNDER FUTURE DEVELOPMENT",
       "summary": "Explore the code, documentation and latest updates.",
@@ -53,23 +69,7 @@
         "HTML"
       ],
       "url": "https://github.com/MeazbahMehedi/CampusFind",
-      "footer": "Last commit: 11 days ago · 0 stars"
-    },
-    {
-      "status": "Under future development",
-      "last_commit_at": "2026-10-27T10:05:00.000Z",
-      "slug": "live-4",
-      "name": "ProjectPilot",
-      "category": "UNDER FUTURE DEVELOPMENT",
-      "summary": "Java Swing desktop workspace for university…",
-      "description": "Java Swing desktop workspace for university project-topic selection, supervision and waitlists.",
-      "stack": [
-        "Java",
-        "Batchfile",
-        "Shell"
-      ],
-      "url": "https://github.com/MeazbahMehedi/ProjectPilot",
-      "footer": "Last commit: 42 days ago · 0 stars"
+      "footer": "Last commit: 12 days ago · 0 stars"
     }
   ]
 }
