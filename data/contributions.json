@@ -1,12 +1,8 @@
 {
   "username": "MeazbahMehedi",
-  "updated_at": "2026-12-28T17:40:09Z",
+  "updated_at": "2026-12-29T01:16:14Z",
   "source": "GitHub GraphQL contribution calendar",
   "days": [
-    {
-      "date": "2026-11-28",
-      "contributions": 10
-    },
     {
       "date": "2026-11-29",
       "contributions": 0
@@ -125,6 +121,10 @@
     },
     {
       "date": "2026-12-28",
+      "contributions": 0
+    },
+    {
+      "date": "2026-12-29",
       "contributions": 0
     }
   ]
