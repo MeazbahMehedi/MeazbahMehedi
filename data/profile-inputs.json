@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "utcDate": "2026-12-30",
+  "utcDate": "2026-12-31",
   "timezone": "Asia/Shanghai",
   "privateReadConfigured": false,
   "publicProjects": [
@@ -281,10 +281,6 @@
   ],
   "contributions": [
     {
-      "date": "2026-11-30",
-      "count": 0
-    },
-    {
       "date": "2026-12-01",
       "count": 0
     },
@@ -402,6 +398,10 @@
     },
     {
       "date": "2026-12-30",
+      "count": 0
+    },
+    {
+      "date": "2026-12-31",
       "count": 0
     }
   ]
